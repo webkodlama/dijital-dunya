@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="50%" style="stop-color:#8b5cf6"/>
+      <stop offset="100%" style="stop-color:#a855f7"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer circle -->
+  <circle cx="50" cy="50" r="45" fill="none" stroke="url(#logoGradient)" stroke-width="3"/>
+  <!-- Middle circle -->
+  <circle cx="50" cy="50" r="35" fill="none" stroke="url(#logoGradient)" stroke-width="2" opacity="0.7"/>
+  <!-- Inner circle -->
+  <circle cx="50" cy="50" r="25" fill="none" stroke="url(#logoGradient)" stroke-width="2" opacity="0.5"/>
+  <!-- Center dot -->
+  <circle cx="50" cy="50" r="8" fill="url(#logoGradient)"/>
+  <!-- Connection lines -->
+  <line x1="50" y1="5" x2="50" y2="25" stroke="url(#logoGradient)" stroke-width="2"/>
+  <line x1="50" y1="75" x2="50" y2="95" stroke="url(#logoGradient)" stroke-width="2"/>
+  <line x1="5" y1="50" x2="25" y2="50" stroke="url(#logoGradient)" stroke-width="2"/>
+  <line x1="75" y1="50" x2="95" y2="50" stroke="url(#logoGradient)" stroke-width="2"/>
+  <!-- Diagonal lines -->
+  <line x1="18" y1="18" x2="32" y2="32" stroke="url(#logoGradient)" stroke-width="1.5" opacity="0.6"/>
+  <line x1="82" y1="82" x2="68" y2="68" stroke="url(#logoGradient)" stroke-width="1.5" opacity="0.6"/>
+  <line x1="82" y1="18" x2="68" y2="32" stroke="url(#logoGradient)" stroke-width="1.5" opacity="0.6"/>
+  <line x1="18" y1="82" x2="32" y2="68" stroke="url(#logoGradient)" stroke-width="1.5" opacity="0.6"/>
+</svg>

@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <!-- Temel Meta Etiketleri -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Etiketleri -->
+    <title>Dijital Dünya | Dijital Dönüşüm ve Teknoloji Rehberi</title>
+    <meta name="description" content="Dijital Dünya ile dijital dönüşüm, yapay zeka, siber güvenlik ve geleceğin teknolojilerini keşfedin. Kolay anlaşılır rehberler ve güncel bilgiler.">
+    <meta name="keywords" content="dijital dünya, dijital dönüşüm, teknoloji, yapay zeka, siber güvenlik, dijital okuryazarlık, blockchain, nesnelerin interneti">
+    <meta name="author" content="Dijital Dünya">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Turkish">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.dijitaldunya.com/">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+    <link rel="apple-touch-icon" href="images/logo.svg">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.dijitaldunya.com/">
+    <meta property="og:title" content="Dijital Dünya | Dijital Dönüşüm ve Teknoloji Rehberi">
+    <meta property="og:description" content="Dijital Dünya ile dijital dönüşüm, yapay zeka, siber güvenlik ve geleceğin teknolojilerini keşfedin.">
+    <meta property="og:image" content="https://www.dijitaldunya.com/images/og-image.jpg">
+    <meta property="og:locale" content="tr_TR">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.dijitaldunya.com/">
+    <meta property="twitter:title" content="Dijital Dünya | Dijital Dönüşüm ve Teknoloji Rehberi">
+    <meta property="twitter:description" content="Dijital Dünya ile dijital dönüşüm, yapay zeka, siber güvenlik ve geleceğin teknolojilerini keşfedin.">
+    <meta property="twitter:image" content="https://www.dijitaldunya.com/images/og-image.jpg">
+    
+    <!-- Schema.org Yapılandırılmış Veriler -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Dijital Dünya",
+        "url": "https://www.dijitaldunya.com",
+        "description": "Dijital dönüşüm ve teknoloji rehberi",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://www.dijitaldunya.com/arama?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Dijital Dünya",
+        "url": "https://www.dijitaldunya.com",
+        "logo": "https://www.dijitaldunya.com/images/logo.svg",
+        "sameAs": [
+            "https://www.facebook.com/dijitaldunya",
+            "https://www.twitter.com/dijitaldunya",
+            "https://www.linkedin.com/company/dijitaldunya",
+            "https://www.instagram.com/dijitaldunya"
+        ]
+    }
+    </script>
+    
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <svg viewBox="0 0 100 100" class="logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="#6366f1" stroke-width="3"/>
+                    <circle cx="50" cy="50" r="35" fill="none" stroke="#8b5cf6" stroke-width="2"/>
+                    <circle cx="50" cy="50" r="25" fill="none" stroke="#a855f7" stroke-width="2"/>
+                    <circle cx="50" cy="50" r="8" fill="#6366f1"/>
+                    <line x1="50" y1="5" x2="50" y2="25" stroke="#6366f1" stroke-width="2"/>
+                    <line x1="50" y1="75" x2="50" y2="95" stroke="#6366f1" stroke-width="2"/>
+                    <line x1="5" y1="50" x2="25" y2="50" stroke="#6366f1" stroke-width="2"/>
+                    <line x1="75" y1="50" x2="95" y2="50" stroke="#6366f1" stroke-width="2"/>
+                </svg>
+            </div>
+            <p class="loader-text">Dijital Dünya Yükleniyor...</p>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" aria-label="Dijital Dünya Ana Sayfa">
+                <svg viewBox="0 0 100 100" class="nav-logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="3"/>
+                    <circle cx="50" cy="50" r="35" fill="none" stroke="currentColor" stroke-width="2"/>
+                    <circle cx="50" cy="50" r="25" fill="none" stroke="currentColor" stroke-width="2"/>
+                    <circle cx="50" cy="50" r="8" fill="currentColor"/>
+                </svg>
+                <span class="nav-logo-text">Dijital Dünya</span>
+            </a>
+            
+            <button class="nav-toggle" id="navToggle" aria-label="Menü Aç/Kapat" aria-expanded="false">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#anasayfa" class="nav-link active">Ana Sayfa</a></li>
+                <li><a href="#nedir" class="nav-link">Dijital Dünya Nedir?</a></li>
+                <li><a href="#donusum" class="nav-link">Dijital Dönüşüm</a></li>
+                <li><a href="#guvenlik" class="nav-link">Siber Güvenlik</a></li>
+                <li><a href="#gelecek" class="nav-link">Geleceğin Teknolojileri</a></li>
+                <li><a href="#iletisim" class="nav-link nav-cta">İletişim</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="anasayfa">
+        <div class="hero-background">
+            <div class="hero-particles" id="particles"></div>
+            <div class="hero-gradient"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-badge" data-aos="fade-down" data-aos-delay="100">
+                <i class="fas fa-rocket"></i>
+                <span>Dijital Çağa Hoş Geldiniz</span>
+            </div>
+            
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+                <span class="gradient-text">Dijital Dünya</span>'ya
+                <br>Adım Atın
+            </h1>
+            
+            <p class="hero-description" data-aos="fade-up" data-aos-delay="300">
+                Dijital dönüşümün kapılarını aralayın. Yapay zeka, blockchain, siber güvenlik ve daha fazlasını 
+                <strong>kolay anlaşılır rehberlerle</strong> keşfedin. Teknolojiyi korkmadan öğrenin!
+            </p>
+            
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                <a href="#nedir" class="btn btn-primary">
+                    <span>Keşfetmeye Başla</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#iletisim" class="btn btn-secondary">
+                    <i class="fas fa-envelope"></i>
+                    <span>Bize Ulaşın</span>
+                </a>
+            </div>
+            
+            <div class="hero-stats" data-aos="fade-up" data-aos-delay="500">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="50">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Rehber</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="10000">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Mutlu Ziyaretçi</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="99">0</span>
+                    <span class="stat-suffix">%</span>
+                    <span class="stat-label">Memnuniyet</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-scroll">
+            <a href="#nedir" class="scroll-indicator" aria-label="Aşağı kaydır">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span class="scroll-text">Aşağı Kaydır</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- What is Digital World Section -->
+    <section class="section section-light" id="nedir">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Başlangıç</span>
+                <h2 class="section-title">Dijital Dünya <span class="gradient-text">Nedir?</span></h2>
+                <p class="section-description">
+                    Dijital dünya, fiziksel ve sanal gerçekliğin bir araya geldiği, teknolojinin hayatımızın 
+                    her alanına nüfuz ettiği yeni bir çağı temsil eder.
+                </p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 class="feature-title">Bağlantılı Dünya</h3>
+                    <p class="feature-text">
+                        İnternet sayesinde dünyanın her yerindeki insanlar ve cihazlar anlık olarak bağlı. 
+                        Mesafe artık bir engel değil!
+                    </p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> 7/24 erişilebilirlik</li>
+                        <li><i class="fas fa-check"></i> Anlık iletişim</li>
+                        <li><i class="fas fa-check"></i> Küresel işbirliği</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card featured" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-badge">Öne Çıkan</div>
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="feature-title">Mobil Öncelikli</h3>
+                    <p class="feature-text">
+                        Akıllı telefonlar hayatımızın merkezinde. Alışverişten eğitime, 
+                        sağlıktan eğlenceye her şey cepte!
+                    </p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Akıllı telefon kullanımı</li>
+                        <li><i class="fas fa-check"></i> Mobil uygulamalar</li>
+                        <li><i class="fas fa-check"></i> Dijital cüzdanlar</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3 class="feature-title">Bulut Teknolojisi</h3>
+                    <p class="feature-text">
+                        Verileriniz artık fiziksel sunucularda değil, bulutta. 
+                        Her yerden, her cihazdan erişim imkanı!
+                    </p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Güvenli depolama</li>
+                        <li><i class="fas fa-check"></i> Otomatik yedekleme</li>
+                        <li><i class="fas fa-check"></i> Ölçeklenebilirlik</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="info-box" data-aos="fade-up" data-aos-delay="400">
+                <div class="info-box-icon">
+                    <i class="fas fa-lightbulb"></i>
+                </div>
+                <div class="info-box-content">
+                    <h4>Did You Know?</h4>
+                    <p>
+                        Dünya nüfusunun <strong>%67'si</strong> internet kullanıyor ve her gün <strong>2.5 quintilyon</strong> 
+                        byte veri üretiliyor. Bu, dijital dünyanın ne kadar hızlı büyüdüğünün bir göstergesi!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital Transformation Section -->
+    <section class="section section-dark" id="donusum">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Dönüşüm</span>
+                <h2 class="section-title">Dijital <span class="gradient-text">Dönüşüm</span></h2>
+                <p class="section-description">
+                    İşletmeler ve bireyler için dijital dönüşüm süreci. Gelenekselden dijitale geçiş adımları.
+                </p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-number">01</div>
+                    <div class="timeline-content">
+                        <div class="timeline-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3>Analiz ve Planlama</h3>
+                        <p>
+                            Mevcut durumunuzu değerlendirin. Hangi alanlarda dijitalleşmeye ihtiyacınız var? 
+                            Hedeflerinizi belirleyin ve bir yol haritası oluşturun.
+                        </p>
+                        <ul class="timeline-list">
+                            <li>SWOT analizi yapın</li>
+                            <li>Dijital olgunluk değerlendirmesi</li>
+                            <li>Bütçe ve kaynak planlaması</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-number">02</div>
+                    <div class="timeline-content">
+                        <div class="timeline-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Eğitim ve Farkındalık</h3>
+                        <p>
+                            Dijital dönüşüm sadece teknoloji değil, insan meselesidir. 
+                            Ekibinizi eğitin ve değişime hazırlayın.
+                        </p>
+                        <ul class="timeline-list">
+                            <li>Dijital okuryazarlık eğitimleri</li>
+                            <li>Çalışan motivasyonu</li>
+                            <li>Değişim yönetimi</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-number">03</div>
+                    <div class="timeline-content">
+                        <div class="timeline-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3>Teknoloji Entegrasyonu</h3>
+                        <p>
+                            Doğru araçları seçin ve entegre edin. Bulut çözümleri, otomasyon, 
+                            veri analitiği ve daha fazlası.
+                        </p>
+                        <ul class="timeline-list">
+                            <li>Bulut geçişi</li>
+                            <li>Otomasyon sistemleri</li>
+                            <li>CRM ve ERP çözümleri</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-number">04</div>
+                    <div class="timeline-content">
+                        <div class="timeline-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Optimizasyon</h3>
+                        <p>
+                            Sürekli iyileştirme. Verileri analiz edin, geri bildirim alın 
+                            ve süreçlerinizi optimize edin.
+                        </p>
+                        <ul class="timeline-list">
+                            <li>Performans ölçümü</li>
+                            <li>Geri bildirim döngüsü</li>
+                            <li>Sürekli gelişim</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cta-box" data-aos="zoom-in">
+                <div class="cta-box-content">
+                    <h3>Dijital Dönüşümünüze Başlamaya Hazır mısınız?</h3>
+                    <p>Uzman ekibimiz size özel çözümler sunmak için hazır.</p>
+                    <a href="#iletisim" class="btn btn-white">
+                        <span>Ücretsiz Danışmanlık Al</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cyber Security Section -->
+    <section class="section section-light" id="guvenlik">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">Güvenlik</span>
+                <h2 class="section-title">Siber <span class="gradient-text">Güvenlik</span></h2>
+                <p class="section-description">
+                    Dijital dünyada güvende kalmanın yolları. Temel güvenlik pratikleri ve bilinçli internet kullanımı.
+                </p>
+            </div>
+            
+            <div class="security-grid">
+                <div class="security-main" data-aos="fade-right">
+                    <div class="security-visual">
+                        <div class="shield-container">
+                            <div class="shield">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="shield-ring ring-1"></div>
+                            <div class="shield-ring ring-2"></div>
+                            <div class="shield-ring ring-3"></div>
+                        </div>
+                    </div>
+                    <h3>Neden Siber Güvenlik Önemli?</h3>
+                    <p>
+                        Her gün binlerce siber saldırı gerçekleşiyor. Kişisel verilerinizi, 
+                        finansal bilgilerinizi ve dijital kimliğinizi korumak için temel 
+                        güvenlik önlemlerini almanız şart!
+                    </p>
+                    <div class="threat-stats">
+                        <div class="threat-item">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            <span>Her 39 saniyede bir siber saldırı</span>
+                        </div>
+                        <div class="threat-item">
+                            <i class="fas fa-user-secret"></i>
+                            <span>Günde 300.000+ yeni kötü amaçlı yazılım</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="security-tips" data-aos="fade-left">
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-key"></i>
+                        </div>
+                        <div class="tip-content">
+                            <h4>Güçlü Parolalar</h4>
+                            <p>
+                                En az 12 karakter, büyük-küçük harf, rakam ve sembol kullanın. 
+                                Aynı şifreyi tekrar kullanmayın!
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-fingerprint"></i>
+                        </div>
+                        <div class="tip-content">
+                            <h4>İki Faktörlü Doğrulama (2FA)</h4>
+                            <p>
+                                Hesaplarınıza ekstra güvenlik katmanı ekleyin. 
+                                SMS veya doğrulama uygulamalarını kullanın.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-envelope-open-text"></i>
+                        </div>
+                        <div class="tip-content">
+                            <h4>Oltalama (Phishing) Farkındalığı</h4>
+                            <p>
+                                Şüpheli e-postalara tıklamayın. Gönderen adresini kontrol edin 
+                                ve kişisel bilgilerinizi paylaşmayın.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                        <div class="tip-content">
+                            <h4>Güncellemeleri Yapın</h4>
+                            <p>
+                                Yazılım ve işletim sistemi güncellemelerini düzenli yapın. 
+                                Güncellemeler güvenlik açıklarını kapatır.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-wifi"></i>
+                        </div>
+                        <div class="tip-content">
+                            <h4>Güvenli Ağ Kullanımı</h4>
+                            <p>
+                                Halka açık Wi-Fi'lerde dikkatli olun. VPN kullanın ve 
+                                hassas işlemler için güvenli ağları tercih edin.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Technologies Section -->
+    <section class="section section-gradient" id="gelecek">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge badge-white">Gelecek</span>
+                <h2 class="section-title text-white">Geleceğin <span class="text-highlight">Teknolojileri</span></h2>
+                <p class="section-description text-light">
+                    Yarını şekillendiren teknolojileri keşfedin. Yapay zeka, blockchain, IoT ve daha fazlası.
+                </p>
+            </div>
+            
+            <div class="tech-carousel" data-aos="fade-up">
+                <div class="tech-card">
+                    <div class="tech-image">
+                        <div class="tech-icon-large">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                    </div>
+                    <div class="tech-content">
+                        <span class="tech-category">Yapay Zeka</span>
+                        <h3>Artificial Intelligence</h3>
+                        <p>
+                            Makinelerin insan gibi düşünmesini ve öğrenmesini sağlayan teknoloji. 
+                            Chatbotlardan otonom araçlara, sağlıktan eğitime her alanda devrim yaratıyor.
+                        </p>
+                        <ul class="tech-features">
+                            <li>Makine Öğrenmesi</li>
+                            <li>Doğal Dil İşleme</li>
+                            <li>Bilgisayarlı Görü</li>
+                            <li>Otonom Sistemler</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="tech-card">
+                    <div class="tech-image">
+                        <div class="tech-icon-large">
+                            <i class="fas fa-cubes"></i>
+                        </div>
+                    </div>
+                    <div class="tech-content">
+                        <span class="tech-category">Dağıtık Defter</span>
+                        <h3>Blockchain</h3>
+                        <p>
+                            Merkeziyetsiz, şeffaf ve güvenli veri depolama teknolojisi. 
+                            Kripto paralardan akıllı sözleşmelere, tedarik zincirinden sağlık kayıtlarına kadar.
+                        </p>
+                        <ul class="tech-features">
+                            <li>Kripto Para</li>
+                            <li>Akıllı Sözleşmeler</li>
+                            <li>NFT'ler</li>
+                            <li>DeFi</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="tech-card">
+                    <div class="tech-image">
+                        <div class="tech-icon-large">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                    </div>
+                    <div class="tech-content">
+                        <span class="tech-category">Bağlantı</span>
+                        <h3>IoT - Nesnelerin İnterneti</h3>
+                        <p>
+                            Fiziksel cihazların internet üzerinden birbirleriyle iletişim kurması. 
+                            Akıllı evlerden endüstriyel otomasyona kadar geniş bir yelpaze.
+                        </p>
+                        <ul class="tech-features">
+                            <li>Akıllı Ev Sistemleri</li>
+                            <li>Wearable Teknolojiler</li>
+                            <li>Endüstri 4.0</li>
+                            <li>Akıllı Şehirler</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="tech-card">
+                    <div class="tech-image">
+                        <div class="tech-icon-large">
+                            <i class="fas fa-vr-cardboard"></i>
+                        </div>
+                    </div>
+                    <div class="tech-content">
+                        <span class="tech-category">Deneyim</span>
+                        <h3>VR / AR / MR</h3>
+                        <p>
+                            Sanal Gerçeklik (VR), Artırılmış Gerçeklik (AR) ve Karma Gerçeklik (MR) 
+                            ile sınırları zorlayan deneyimler. Eğitimden eğlenceye yeni boyutlar.
+                        </p>
+                        <ul class="tech-features">
+                            <li>Sanal Gerçeklik</li>
+                            <li>Artırılmış Gerçeklik</li>
+                            <li>Karma Gerçeklik</li>
+                            <li>Metaverse</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">SSS</span>
+                <h2 class="section-title">Sıkça Sorulan <span class="gradient-text">Sorular</span></h2>
+            </div>
+            
+            <div class="faq-container" data-aos="fade-up">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Dijital okuryazarlık nedir ve neden önemlidir?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            Dijital okuryazarlık, dijital teknolojileri güvenli ve etkin bir şekilde kullanma, 
+                            anlama ve değerlendirme becerisidir. İş hayatında ve günlük yaşamda başarılı olmak 
+                            için artık vazgeçilmez bir beceridir.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Küçük işletmeler için dijital dönüşüm neden gerekli?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            Dijital dönüşüm, küçük işletmelerin verimliliğini artırır, maliyetleri düşürür, 
+                            müşteri deneyimini iyileştirir ve büyük şirketlerle rekabet etme imkanı sunar. 
+                            Ayrıca pandemi döneminde gördüğümüz gibi, iş sürekliliği için kritik öneme sahiptir.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Yapay zeka işimi elimden alacak mı?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            Yapay zeka bazı işleri otomatikleştirse de, yeni iş alanları da yaratıyor. 
+                            Önemli olan AI'yi bir araç olarak kullanmayı öğrenmek ve sürekli kendinizi 
+                            geliştirmek. Yaratıcılık, duygusal zeka ve karmaşık problem çözme gibi 
+                            beceriler her zaman değerli olacak.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Hangi dijital becerileri öğrenmeliyim?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            Temel dijital okuryazarlık, ofis yazılımları, sosyal medya yönetimi, 
+                            temel veri analizi ve siber güvenlik bilgisi herkes için faydalıdır. 
+                            İlgi alanınıza göre kodlama, dijital pazarlama, grafik tasarım veya 
+                            veri bilimi gibi alanlara yönelebilirsiniz.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Dijital dünyada nasıl güvende kalırım?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            Güçlü ve benzersiz parolalar kullanın, iki faktörlü doğrulama aktif edin, 
+                            şüpheli bağlantılara tıklamayın, güncellemeleri düzenli yapın ve kişisel 
+                            bilgilerinizi dikkatli paylaşın. Ayrıca güvenilir bir antivirüs yazılımı kullanın.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section section-dark">
+        <div class="container">
+            <div class="newsletter" data-aos="fade-up">
+                <div class="newsletter-content">
+                    <div class="newsletter-icon">
+                        <i class="fas fa-paper-plane"></i>
+                    </div>
+                    <h2>Dijital Dünya Bültenine Abone Olun</h2>
+                    <p>
+                        Güncel teknoloji haberleri, ipuçları ve özel içerikler için e-posta listemize katılın. 
+                        Spam yok, sadece değerli bilgiler!
+                    </p>
+                    
+                    <form class="newsletter-form" id="newsletterForm">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Adınız" required>
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="E-posta adresiniz" required>
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large">
+                            <span>Abone Ol</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </form>
+                    
+                    <p class="newsletter-note">
+                        <i class="fas fa-lock"></i> Bilgileriniz güvende. istediğiniz zaman abonelikten çıkabilirsiniz.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-light" id="iletisim">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-badge">İletişim</span>
+                <h2 class="section-title">Bizimle <span class="gradient-text">İletişime Geçin</span></h2>
+                <p class="section-description">
+                    Sorularınız mı var? Size yardımcı olmaktan mutluluk duyarız.
+                </p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Adres</h4>
+                            <p>Teknopark İstanbul<br>Pendik, İstanbul</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>E-posta</h4>
+                            <p>info@dijitaldunya.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Telefon</h4>
+                            <p>+90 212 123 45 67</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <h4>Sosyal Medya</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="YouTube">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Adınız</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-posta</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Konu</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Seçiniz...</option>
+                                <option value="general">Genel Bilgi</option>
+                                <option value="consulting">Danışmanlık</option>
+                                <option value="training">Eğitim</option>
+                                <option value="partnership">İş Birliği</option>
+                                <option value="other">Diğer</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mesajınız</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="privacy" required>
+                                <span class="checkmark"></span>
+                                <span class="checkbox-text">
+                                    <a href="#">Gizlilik politikası</a>nı okudum ve kabul ediyorum.
+                                </span>
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-large btn-full">
+                            <span>Mesaj Gönder</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#" class="footer-logo">
+                            <svg viewBox="0 0 100 100" class="footer-logo-svg">
+                                <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="3"/>
+                                <circle cx="50" cy="50" r="35" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="50" cy="50" r="25" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="50" cy="50" r="8" fill="currentColor"/>
+                            </svg>
+                            <span>Dijital Dünya</span>
+                        </a>
+                        <p>
+                            Dijital dönüşüm yolculuğunuzda yanınızdayız. 
+                            Teknolojiyi kolay ve anlaşılır hale getiriyoruz.
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <h4>Hızlı Bağlantılar</h4>
+                        <ul>
+                            <li><a href="#anasayfa">Ana Sayfa</a></li>
+                            <li><a href="#nedir">Dijital Dünya Nedir?</a></li>
+                            <li><a href="#donusum">Dijital Dönüşüm</a></li>
+                            <li><a href="#guvenlik">Siber Güvenlik</a></li>
+                            <li><a href="#gelecek">Geleceğin Teknolojileri</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <h4>Kaynaklar</h4>
+                        <ul>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">E-Kitaplar</a></li>
+                            <li><a href="#">Webinarlar</a></li>
+                            <li><a href="#">Sözlük</a></li>
+                            <li><a href="#">SSS</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <h4>Yasal</h4>
+                        <ul>
+                            <li><a href="#">Gizlilik Politikası</a></li>
+                            <li><a href="#">Kullanım Koşulları</a></li>
+                            <li><a href="#">Çerez Politikası</a></li>
+                            <li><a href="#">KVKK Aydınlatma Metni</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Dijital Dünya. Tüm hakları saklıdır.</p>
+                <p class="footer-made">
+                    <i class="fas fa-heart"></i> ile yapıldı
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Yukarı git">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle"></i>
+            <span class="toast-message">İşlem başarılı!</span>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
